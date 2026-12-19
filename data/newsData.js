@@ -3,6 +3,26 @@
 
 const newsItems = [
   {
+    date: '12/12',
+    content: 'New paper accepted at HRI 2027.'
+  },
+  {
+    date: '12/12',
+    content: 'Five papers accepted at CHI 2027.'
+  },
+  {
+    date: '11/12',
+    content: 'New paper accepted in ACM TiiS.'
+  },
+  {
+    date: '11/12',
+    content: 'New paper accepted at GROUP 2027.'
+  },
+  {
+    date: '10/12',
+    content: 'Received a gift from Google to support research on age verification.'
+  },
+  {
     date: '05/26',
     content: 'HAIPS Workshop accepted at COLM 2026.'
   },
