@@ -4,11 +4,11 @@
 const newsItems = [
   {
     date: '12/12',
-    content: 'New paper accepted at HRI 2027.'
+    content: 'Five papers accepted at CHI 2027.'
   },
   {
     date: '12/12',
-    content: 'Five papers accepted at CHI 2027.'
+    content: 'New paper accepted at HRI 2027.'
   },
   {
     date: '11/12',
@@ -21,6 +21,14 @@ const newsItems = [
   {
     date: '10/12',
     content: 'Received a gift from Google to support research on age verification.'
+  },
+  {
+    date: '10/26',
+    content: 'An ASSETS 2026 paper received a Best Paper Honorable Mention.'
+  },
+  {
+    date: '07/26',
+    content: 'Two new papers accepted at ASSETS 2026.'
   },
   {
     date: '05/26',
