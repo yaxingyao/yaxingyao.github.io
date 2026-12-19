@@ -20,6 +20,10 @@ const newsItems = [
   },
   {
     date: '10/12',
+    content: 'Announcing the inaugural <a href="https://haic.cc/">Human-AI Interaction Conference (HAIC)</a>, taking place in June 2027 in Washington, DC.'
+  },
+  {
+    date: '10/12',
     content: 'Received a gift from Google to support research on age verification.'
   },
   {
